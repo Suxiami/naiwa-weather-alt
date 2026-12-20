@@ -687,6 +687,8 @@
 					MARKETING_VERSION = 1.2;
 					CURRENT_PROJECT_VERSION = 1;
 					IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+					SDKROOT = iphoneos;
+					SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 					SWIFT_VERSION = 5.0;
 					TARGETED_DEVICE_FAMILY = "1,2";
 					CODE_SIGN_STYLE = Automatic;
@@ -704,6 +706,8 @@
 					MARKETING_VERSION = 1.2;
 					CURRENT_PROJECT_VERSION = 1;
 					IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+					SDKROOT = iphoneos;
+					SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 					SWIFT_VERSION = 5.0;
 					TARGETED_DEVICE_FAMILY = "1,2";
 					CODE_SIGN_STYLE = Automatic;
@@ -721,6 +725,8 @@
 					MARKETING_VERSION = 1.2;
 					CURRENT_PROJECT_VERSION = 1;
 					IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+					SDKROOT = iphoneos;
+					SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 					SWIFT_VERSION = 5.0;
 					TARGETED_DEVICE_FAMILY = "1,2";
 					CODE_SIGN_STYLE = Automatic;
@@ -738,6 +744,8 @@
 					MARKETING_VERSION = 1.2;
 					CURRENT_PROJECT_VERSION = 1;
 					IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+					SDKROOT = iphoneos;
+					SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 					SWIFT_VERSION = 5.0;
 					TARGETED_DEVICE_FAMILY = "1,2";
 					CODE_SIGN_STYLE = Automatic;
