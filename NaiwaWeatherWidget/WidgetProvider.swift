@@ -58,8 +58,8 @@ struct WeatherWidgetProvider: TimelineProvider {
         // 温度换算到当前单位。
         let currentTemp = unit.convert(current?.temp ?? 0)
         let feelsLike = unit.convert(current?.feelsLike ?? 0)
-        let highTemp = today?.tempHigh.map { unit.convert($0) }
-        let lowTemp = today?.tempLow.map { unit.convert($0) }
+        let highTemp = (today?.tempHigh).map { unit.convert($0) }
+        let lowTemp = (today?.tempLow).map { unit.convert($0) }
 
         // 简要逐小时：取前 6 条，温度换算到当前单位。
         let hourly: [HourlySnapshot] = (weather.hourly ?? []).prefix(6).enumerated().map { index, item in
