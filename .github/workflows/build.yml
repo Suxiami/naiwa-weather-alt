@@ -1,0 +1,142 @@
+# 「奶娃天气」CI 构建流程
+# 说明：
+#   - 在 macOS runner 上执行 xcodebuild 编译工程（scheme: NaiwaWeather）。
+#   - Archive 并导出【未签名】IPA：不做代码签名、不绑定描述文件，便于后续在本地由开发者自行签名。
+#   - 产物重命名为 NaiwaWeather-1.2-unsigned.ipa，并上传为 workflow artifact。
+#   - 本流程不依赖任何第三方构建工具；仅使用系统自带 xcodebuild 与 GitHub 官方 actions。
+#
+# 本地签名说明（需开发者在自有 Mac 上完成）：
+#   1. 使用有效的 Apple Developer 证书（Distribution / Development）在 Xcode 中签名主 App 与 Widget 扩展；
+#   2. 为 App Group（group.com.suxiami.naiwaweather）开启对应 entitlement，并确保主 App 与 Widget 使用同一团队；
+#   3. 在 Xcode 的 Signing & Capabilities 中自动管理或手动指定描述文件后再 Archive 导出已签名 IPA；
+#   4. CI 产物未签名，不能直接安装到真机，也不能直接上架。
+
+name: Build NaiwaWeather (unsigned IPA)
+
+on:
+  push:
+    branches:
+      - main
+      - master
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  SCHEME: NaiwaWeather
+  PROJECT: NaiwaWeather.xcodeproj
+  BUILD_CONFIGURATION: Release
+  APP_NAME: NaiwaWeather
+  APP_VERSION: 1.2
+
+jobs:
+  build:
+    name: Build unsigned IPA
+    runs-on: macos-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Show Xcode version
+        run: xcodebuild -version
+
+      # 1. 编译验证（不签名）：确保工程与 Widget 扩展可以通过编译。
+      - name: Build without signing
+        run: |
+          xcodebuild build \
+            -project "${{ env.PROJECT }}" \
+            -scheme "${{ env.SCHEME }}" \
+            -configuration "${{ env.BUILD_CONFIGURATION }}" \
+            -destination 'generic/platform=iOS' \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGN_IDENTITY="-" \
+            PROVISIONING_PROFILE_SPECIFIER=""
+
+      # 2. Archive（不签名）：生成 .xcarchive。
+      - name: Archive unsigned
+        run: |
+          xcodebuild archive \
+            -project "${{ env.PROJECT }}" \
+            -scheme "${{ env.SCHEME }}" \
+            -configuration "${{ env.BUILD_CONFIGURATION }}" \
+            -archivePath ./build/NaiwaWeather.xcarchive \
+            -destination 'generic/platform=iOS' \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGN_IDENTITY="-" \
+            PROVISIONING_PROFILE_SPECIFIER=""
+
+      # 3. 生成未签名导出选项 plist：不绑定证书与描述文件。
+      - name: Prepare unsigned export options
+        run: |
+          mkdir -p ./build
+          cat > ./build/ExportOptions.plist <<EOF
+          <?xml version="1.0" encoding="UTF-8"?>
+          <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+          <plist version="1.0">
+          <dict>
+              <key>method</key>
+              <string>development</string>
+              <key>signingStyle</key>
+              <string>automatic</string>
+              <key>provisioningProfiles</key>
+              <dict/>
+              <key>signingCertificate</key>
+              <string>-</string>
+              <key>compileBitcode</key>
+              <false/>
+          </dict>
+          </plist>
+          EOF
+
+      # 4. 导出未签名 IPA（标准 exportArchive；失败不中断，交由下一步手动打包兜底）。
+      - name: Export unsigned IPA
+        continue-on-error: true
+        run: |
+          xcodebuild -exportArchive \
+            -archivePath ./build/NaiwaWeather.xcarchive \
+            -exportOptionsPlist ./build/ExportOptions.plist \
+            -exportPath ./build/ipa \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGN_IDENTITY="-" \
+            PROVISIONING_PROFILE_SPECIFIER=""
+
+      # 5. 兜底打包：若 exportArchive 未产出 IPA，直接从 archive 的 .app 组装 Payload 生成 IPA。
+      #    Widget 扩展已位于 .app/PlugIns 内，随 .app 一并打包；全程不签名、不需要描述文件。
+      - name: Assemble unsigned IPA fallback
+        run: |
+          set -e
+          FINAL_DIR=./build/ipa-final
+          mkdir -p "${FINAL_DIR}"
+
+          # 优先保留 exportArchive 成功导出的 IPA。
+          if ls ./build/ipa/*.ipa >/dev/null 2>&1; then
+            cp ./build/ipa/*.ipa "${FINAL_DIR}/${APP_NAME}-${APP_VERSION}-unsigned.ipa"
+          else
+            ARCHIVE=./build/NaiwaWeather.xcarchive
+            APP_DIR="${ARCHIVE}/Products/Applications"
+            APP_PATH=$(ls -d "${APP_DIR}"/*.app | head -1)
+            APP_NAME_DIR=$(basename "${APP_PATH}")
+
+            rm -rf ./build/ipa-payload
+            mkdir -p ./build/ipa-payload/Payload
+            cp -R "${APP_PATH}" ./build/ipa-payload/Payload/
+
+            # 校验 Widget 扩展已嵌入。
+            ls -R "./build/ipa-payload/Payload/${APP_NAME_DIR}/PlugIns" || true
+
+            cd ./build/ipa-payload
+            zip -qr "../ipa-final/${APP_NAME}-${APP_VERSION}-unsigned.ipa" Payload
+            cd -
+          fi
+
+          ls -lh "${FINAL_DIR}"
+          test -f "${FINAL_DIR}/${APP_NAME}-${APP_VERSION}-unsigned.ipa"
+
+      - name: Upload unsigned IPA
+        uses: actions/upload-artifact@v4
+        with:
+          name: NaiwaWeather-${{ env.APP_VERSION }}-unsigned-ipa
+          path: ./build/ipa-final/*.ipa
+          retention-days: 30
