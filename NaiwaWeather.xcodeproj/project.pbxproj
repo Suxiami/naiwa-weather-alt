@@ -1,0 +1,812 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 70;
+	objects = {
+		2F5F091544EED2633907C92C = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = "AppState.swift";
+			path = "NaiwaWeather/App/AppState.swift";
+			sourceTree = "<group>";
+		};
+		3F1DA01501B20A30A29BD7A4 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = "NaiwaWeatherApp.swift";
+			path = "NaiwaWeather/App/NaiwaWeatherApp.swift";
+			sourceTree = "<group>";
+		};
+		63E00424004BA6F5652771B4 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = "WeatherModels.swift";
+			path = "NaiwaWeather/Models/WeatherModels.swift";
+			sourceTree = "<group>";
+		};
+		E81E55C77746F9A650A47175 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = "APIClient.swift";
+			path = "NaiwaWeather/Networking/APIClient.swift";
+			sourceTree = "<group>";
+		};
+		A1F35A71CF96FFAED7770EE9 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = "AppGroupStore.swift";
+			path = "NaiwaWeather/Storage/AppGroupStore.swift";
+			sourceTree = "<group>";
+		};
+		DAEABE42A3F659E05AED69B4 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = "CityStore.swift";
+			path = "NaiwaWeather/Storage/CityStore.swift";
+			sourceTree = "<group>";
+		};
+		4FBE9422B8DC3DFC2AC38B83 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = "Formatters.swift";
+			path = "NaiwaWeather/Utilities/Formatters.swift";
+			sourceTree = "<group>";
+		};
+		9D3A4F8725410DAC03875A04 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = "Haptics.swift";
+			path = "NaiwaWeather/Utilities/Haptics.swift";
+			sourceTree = "<group>";
+		};
+		42B393DCCC98D3FA6A11A318 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = "Units.swift";
+			path = "NaiwaWeather/Utilities/Units.swift";
+			sourceTree = "<group>";
+		};
+		9C625BB839670B2A08C28B3E = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = "CoolingAlertCard.swift";
+			path = "NaiwaWeather/Views/Cards/CoolingAlertCard.swift";
+			sourceTree = "<group>";
+		};
+		A7252E2ECFD60C9266722634 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = "DailyHorizontalCards.swift";
+			path = "NaiwaWeather/Views/Cards/DailyHorizontalCards.swift";
+			sourceTree = "<group>";
+		};
+		5EE121FBE4765DA0EE9CF593 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = "DailyListTemperatureBars.swift";
+			path = "NaiwaWeather/Views/Cards/DailyListTemperatureBars.swift";
+			sourceTree = "<group>";
+		};
+		76B0A23D43CE063F2CEE5EEF = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = "DayCardPair.swift";
+			path = "NaiwaWeather/Views/Cards/DayCardPair.swift";
+			sourceTree = "<group>";
+		};
+		199D666CF255EA18C29999E2 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = "MetricGridCard.swift";
+			path = "NaiwaWeather/Views/Cards/MetricGridCard.swift";
+			sourceTree = "<group>";
+		};
+		1174C02F1A5DC578A4FE162E = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = "MinutelyCard.swift";
+			path = "NaiwaWeather/Views/Cards/MinutelyCard.swift";
+			sourceTree = "<group>";
+		};
+		7AC5651CB6BB7E1FDAC4777B = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = "WarningCard.swift";
+			path = "NaiwaWeather/Views/Cards/WarningCard.swift";
+			sourceTree = "<group>";
+		};
+		70F4B747B68231C2A7024032 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = "HourlyListView.swift";
+			path = "NaiwaWeather/Views/Charts/HourlyListView.swift";
+			sourceTree = "<group>";
+		};
+		4A7873B265BF1AA670E67157 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = "TemperatureChartView.swift";
+			path = "NaiwaWeather/Views/Charts/TemperatureChartView.swift";
+			sourceTree = "<group>";
+		};
+		1B393D92F16437A0C2878463 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = "CitySearchView.swift";
+			path = "NaiwaWeather/Views/Cities/CitySearchView.swift";
+			sourceTree = "<group>";
+		};
+		CB47FFCD8D2EB9C3C9A7F021 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = "LifeIndexGridView.swift";
+			path = "NaiwaWeather/Views/Detail/LifeIndexGridView.swift";
+			sourceTree = "<group>";
+		};
+		409876B9736A196355446DA6 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = "MetricDetailView.swift";
+			path = "NaiwaWeather/Views/Detail/MetricDetailView.swift";
+			sourceTree = "<group>";
+		};
+		1AABDC47FD98B697E4EA6EE7 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = "SourceStatusListView.swift";
+			path = "NaiwaWeather/Views/Detail/SourceStatusListView.swift";
+			sourceTree = "<group>";
+		};
+		AA914ACAC0A3FA73918C8DA8 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = "SunMoonCompassView.swift";
+			path = "NaiwaWeather/Views/Detail/SunMoonCompassView.swift";
+			sourceTree = "<group>";
+		};
+		E75B04FFEC2DE93F401C02C4 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = "VoteBreakdownSheet.swift";
+			path = "NaiwaWeather/Views/Detail/VoteBreakdownSheet.swift";
+			sourceTree = "<group>";
+		};
+		60889219E18B04FCAB8CF174 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = "HomeView.swift";
+			path = "NaiwaWeather/Views/Root/HomeView.swift";
+			sourceTree = "<group>";
+		};
+		AD5DA946955D7678CF47CE8B = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = "MainTabView.swift";
+			path = "NaiwaWeather/Views/Root/MainTabView.swift";
+			sourceTree = "<group>";
+		};
+		457C2279C47772FC73D4B664 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = "SettingsView.swift";
+			path = "NaiwaWeather/Views/Settings/SettingsView.swift";
+			sourceTree = "<group>";
+		};
+		C7787A09AE171D1F85B1DE4E = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = "CurrentWeatherHeader.swift";
+			path = "NaiwaWeather/Views/Weather/CurrentWeatherHeader.swift";
+			sourceTree = "<group>";
+		};
+		3E2EBB9AB019D58EFD95EDA3 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = "WeatherBackgroundView.swift";
+			path = "NaiwaWeather/Views/Weather/WeatherBackgroundView.swift";
+			sourceTree = "<group>";
+		};
+		53F889C2B811FF7A4556FBA8 = {
+			isa = PBXFileReference;
+			lastKnownFileType = folder.assetcatalog;
+			name = "Assets.xcassets";
+			path = "NaiwaWeather/Resources/Assets.xcassets";
+			sourceTree = "<group>";
+		};
+		55ACA1050A0559008B15CF2F = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.plist.xml;
+			name = "Info.plist";
+			path = "NaiwaWeather/Info.plist";
+			sourceTree = "<group>";
+		};
+		AB2F1FF6EE6A568C3E1AF487 = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.plist.entitlements;
+			name = "NaiwaWeather.entitlements";
+			path = "NaiwaWeather/NaiwaWeather.entitlements";
+			sourceTree = "<group>";
+		};
+		E893C803A20E2FE616260D2B = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = "LockScreenWidgets.swift";
+			path = "NaiwaWeatherWidget/LockScreenWidgets.swift";
+			sourceTree = "<group>";
+		};
+		DC9912314E594AF65613F62D = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = "SharedCacheReader.swift";
+			path = "NaiwaWeatherWidget/SharedCacheReader.swift";
+			sourceTree = "<group>";
+		};
+		92C79D27371FF8611C0598DF = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = "SmallMediumLargeWidgets.swift";
+			path = "NaiwaWeatherWidget/SmallMediumLargeWidgets.swift";
+			sourceTree = "<group>";
+		};
+		B396636669B9227902D43B86 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = "WidgetBundle.swift";
+			path = "NaiwaWeatherWidget/WidgetBundle.swift";
+			sourceTree = "<group>";
+		};
+		A68FEEE67DA3EC67CA016281 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = "WidgetEntry.swift";
+			path = "NaiwaWeatherWidget/WidgetEntry.swift";
+			sourceTree = "<group>";
+		};
+		9412CA8104443B396A305DE4 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = "WidgetProvider.swift";
+			path = "NaiwaWeatherWidget/WidgetProvider.swift";
+			sourceTree = "<group>";
+		};
+		3FA9403A10EF85C3E418F259 = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.plist.xml;
+			name = "Info.plist";
+			path = "NaiwaWeatherWidget/Info.plist";
+			sourceTree = "<group>";
+		};
+		1E18B5E3C2CD20799E1C9170 = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.plist.entitlements;
+			name = "NaiwaWeatherWidget.entitlements";
+			path = "NaiwaWeatherWidget/NaiwaWeatherWidget.entitlements";
+			sourceTree = "<group>";
+		};
+		8E42256A89ABABDDA8DEA8F9 = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.application;
+			includeInIndex = 0;
+			name = "NaiwaWeather.app";
+			path = "NaiwaWeather.app";
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		8C8D2AA1380DC38ED14C8771 = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.app-extension;
+			includeInIndex = 0;
+			name = "NaiwaWeatherWidget.appex";
+			path = "NaiwaWeatherWidget.appex";
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		5CE520DE9C9F6F2D1DF9E21A = {
+			isa = PBXBuildFile;
+			fileRef = 2F5F091544EED2633907C92C;
+		};
+		E841DDA1D23C63440B1367F2 = {
+			isa = PBXBuildFile;
+			fileRef = 3F1DA01501B20A30A29BD7A4;
+		};
+		45C15B610E03DB21F59E8154 = {
+			isa = PBXBuildFile;
+			fileRef = 63E00424004BA6F5652771B4;
+		};
+		6A7B97794C9AC9C9B074D884 = {
+			isa = PBXBuildFile;
+			fileRef = E81E55C77746F9A650A47175;
+		};
+		5340C873EB3FCDC2B66345C8 = {
+			isa = PBXBuildFile;
+			fileRef = A1F35A71CF96FFAED7770EE9;
+		};
+		381AFF36C8207FDB9986BA5C = {
+			isa = PBXBuildFile;
+			fileRef = DAEABE42A3F659E05AED69B4;
+		};
+		8594E9FD4555B32078740E7E = {
+			isa = PBXBuildFile;
+			fileRef = 4FBE9422B8DC3DFC2AC38B83;
+		};
+		BB97ACCA720B44039EC66616 = {
+			isa = PBXBuildFile;
+			fileRef = 9D3A4F8725410DAC03875A04;
+		};
+		613070FF76092177F2BAD480 = {
+			isa = PBXBuildFile;
+			fileRef = 42B393DCCC98D3FA6A11A318;
+		};
+		022C20F0585252A5FF72D5B0 = {
+			isa = PBXBuildFile;
+			fileRef = 9C625BB839670B2A08C28B3E;
+		};
+		A64232BF20F54CB63D912F12 = {
+			isa = PBXBuildFile;
+			fileRef = A7252E2ECFD60C9266722634;
+		};
+		21ECEAA6BF832535D8C2B618 = {
+			isa = PBXBuildFile;
+			fileRef = 5EE121FBE4765DA0EE9CF593;
+		};
+		58E37A05C45E6542AB26D6A1 = {
+			isa = PBXBuildFile;
+			fileRef = 76B0A23D43CE063F2CEE5EEF;
+		};
+		965C4FF03F6AD6692D16538A = {
+			isa = PBXBuildFile;
+			fileRef = 199D666CF255EA18C29999E2;
+		};
+		FD55AAADCF7B7B15944FD3FE = {
+			isa = PBXBuildFile;
+			fileRef = 1174C02F1A5DC578A4FE162E;
+		};
+		CEDA832EA932CA7A9FD65787 = {
+			isa = PBXBuildFile;
+			fileRef = 7AC5651CB6BB7E1FDAC4777B;
+		};
+		CDC87A747E62367E59E9FB0B = {
+			isa = PBXBuildFile;
+			fileRef = 70F4B747B68231C2A7024032;
+		};
+		9817AB9EAF455DDFE5F2AA0D = {
+			isa = PBXBuildFile;
+			fileRef = 4A7873B265BF1AA670E67157;
+		};
+		FBED12E67D8127AE9510697C = {
+			isa = PBXBuildFile;
+			fileRef = 1B393D92F16437A0C2878463;
+		};
+		2A13BC8B99D9D2E0E1399FDC = {
+			isa = PBXBuildFile;
+			fileRef = CB47FFCD8D2EB9C3C9A7F021;
+		};
+		D06E9F45811CCACAF9850ABE = {
+			isa = PBXBuildFile;
+			fileRef = 409876B9736A196355446DA6;
+		};
+		609A30536641325205520231 = {
+			isa = PBXBuildFile;
+			fileRef = 1AABDC47FD98B697E4EA6EE7;
+		};
+		E3939F6D9126CD27A3FACD24 = {
+			isa = PBXBuildFile;
+			fileRef = AA914ACAC0A3FA73918C8DA8;
+		};
+		0B2FC8B63FE4C1F08B3AE3D6 = {
+			isa = PBXBuildFile;
+			fileRef = E75B04FFEC2DE93F401C02C4;
+		};
+		5A9B59550FF57DE3D33F0CA6 = {
+			isa = PBXBuildFile;
+			fileRef = 60889219E18B04FCAB8CF174;
+		};
+		8B1468DF8B3FA4F07458A47D = {
+			isa = PBXBuildFile;
+			fileRef = AD5DA946955D7678CF47CE8B;
+		};
+		0921A2A404E6613684516558 = {
+			isa = PBXBuildFile;
+			fileRef = 457C2279C47772FC73D4B664;
+		};
+		4D48CC44CB229C0ABF62F25E = {
+			isa = PBXBuildFile;
+			fileRef = C7787A09AE171D1F85B1DE4E;
+		};
+		BDB74795AE6CBC0F58E81304 = {
+			isa = PBXBuildFile;
+			fileRef = 3E2EBB9AB019D58EFD95EDA3;
+		};
+		B946A73D7A0CC8FAE119A2CD = {
+			isa = PBXBuildFile;
+			fileRef = 53F889C2B811FF7A4556FBA8;
+		};
+		6B70A110C717ECFCE01C2619 = {
+			isa = PBXBuildFile;
+			fileRef = E893C803A20E2FE616260D2B;
+		};
+		6DB8F6A0810D7EB58A89FFD9 = {
+			isa = PBXBuildFile;
+			fileRef = DC9912314E594AF65613F62D;
+		};
+		907827184F3781E474BADF7A = {
+			isa = PBXBuildFile;
+			fileRef = 92C79D27371FF8611C0598DF;
+		};
+		557D056DAE1FD26D0FC8195B = {
+			isa = PBXBuildFile;
+			fileRef = B396636669B9227902D43B86;
+		};
+		7BA44D59F255EF62346EEC97 = {
+			isa = PBXBuildFile;
+			fileRef = A68FEEE67DA3EC67CA016281;
+		};
+		29FFEF0EB94D18F2601F6D32 = {
+			isa = PBXBuildFile;
+			fileRef = 9412CA8104443B396A305DE4;
+		};
+		60D86AF7F62818E455EC2D46 = {
+			isa = PBXGroup;
+			children = (
+				2F5F091544EED2633907C92C,
+				3F1DA01501B20A30A29BD7A4,
+				63E00424004BA6F5652771B4,
+				E81E55C77746F9A650A47175,
+				A1F35A71CF96FFAED7770EE9,
+				DAEABE42A3F659E05AED69B4,
+				4FBE9422B8DC3DFC2AC38B83,
+				9D3A4F8725410DAC03875A04,
+				42B393DCCC98D3FA6A11A318,
+				9C625BB839670B2A08C28B3E,
+				A7252E2ECFD60C9266722634,
+				5EE121FBE4765DA0EE9CF593,
+				76B0A23D43CE063F2CEE5EEF,
+				199D666CF255EA18C29999E2,
+				1174C02F1A5DC578A4FE162E,
+				7AC5651CB6BB7E1FDAC4777B,
+				70F4B747B68231C2A7024032,
+				4A7873B265BF1AA670E67157,
+				1B393D92F16437A0C2878463,
+				CB47FFCD8D2EB9C3C9A7F021,
+				409876B9736A196355446DA6,
+				1AABDC47FD98B697E4EA6EE7,
+				AA914ACAC0A3FA73918C8DA8,
+				E75B04FFEC2DE93F401C02C4,
+				60889219E18B04FCAB8CF174,
+				AD5DA946955D7678CF47CE8B,
+				457C2279C47772FC73D4B664,
+				C7787A09AE171D1F85B1DE4E,
+				3E2EBB9AB019D58EFD95EDA3,
+				53F889C2B811FF7A4556FBA8,
+				55ACA1050A0559008B15CF2F,
+				AB2F1FF6EE6A568C3E1AF487,
+			);
+			path = NaiwaWeather;
+			sourceTree = "<group>";
+		};
+		7BC006063013CF8A350CA18C = {
+			isa = PBXGroup;
+			children = (
+				E893C803A20E2FE616260D2B,
+				DC9912314E594AF65613F62D,
+				92C79D27371FF8611C0598DF,
+				B396636669B9227902D43B86,
+				A68FEEE67DA3EC67CA016281,
+				9412CA8104443B396A305DE4,
+				3FA9403A10EF85C3E418F259,
+				1E18B5E3C2CD20799E1C9170,
+			);
+			path = NaiwaWeatherWidget;
+			sourceTree = "<group>";
+		};
+		7806CD590FC22E1CCB4412FF = {
+			isa = PBXGroup;
+			children = (
+				8E42256A89ABABDDA8DEA8F9,
+				8C8D2AA1380DC38ED14C8771,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		88932FD6DD0EDC80FBF1C921 = {
+			isa = PBXGroup;
+			children = (
+				60D86AF7F62818E455EC2D46,
+				7BC006063013CF8A350CA18C,
+				7806CD590FC22E1CCB4412FF,
+			);
+			sourceTree = "<group>";
+		};
+		B0F53FC2AFDA3376014A0A9B = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5CE520DE9C9F6F2D1DF9E21A,
+				E841DDA1D23C63440B1367F2,
+				45C15B610E03DB21F59E8154,
+				6A7B97794C9AC9C9B074D884,
+				5340C873EB3FCDC2B66345C8,
+				381AFF36C8207FDB9986BA5C,
+				8594E9FD4555B32078740E7E,
+				BB97ACCA720B44039EC66616,
+				613070FF76092177F2BAD480,
+				022C20F0585252A5FF72D5B0,
+				A64232BF20F54CB63D912F12,
+				21ECEAA6BF832535D8C2B618,
+				58E37A05C45E6542AB26D6A1,
+				965C4FF03F6AD6692D16538A,
+				FD55AAADCF7B7B15944FD3FE,
+				CEDA832EA932CA7A9FD65787,
+				CDC87A747E62367E59E9FB0B,
+				9817AB9EAF455DDFE5F2AA0D,
+				FBED12E67D8127AE9510697C,
+				2A13BC8B99D9D2E0E1399FDC,
+				D06E9F45811CCACAF9850ABE,
+				609A30536641325205520231,
+				E3939F6D9126CD27A3FACD24,
+				0B2FC8B63FE4C1F08B3AE3D6,
+				5A9B59550FF57DE3D33F0CA6,
+				8B1468DF8B3FA4F07458A47D,
+				0921A2A404E6613684516558,
+				4D48CC44CB229C0ABF62F25E,
+				BDB74795AE6CBC0F58E81304,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7B3FC2D3640485997EC5329C = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B946A73D7A0CC8FAE119A2CD,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		76535B6EEC56A51C79557182 = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		095263F91C50168984087B8A = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6B70A110C717ECFCE01C2619,
+				6DB8F6A0810D7EB58A89FFD9,
+				907827184F3781E474BADF7A,
+				557D056DAE1FD26D0FC8195B,
+				7BA44D59F255EF62346EEC97,
+				29FFEF0EB94D18F2601F6D32,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EAA7B96DE0437155142268CD = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		30B8F4FA6A11A9833C49CABE = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CFD2AD8190E3F17B9788A52A = {
+			isa = PBXBuildFile;
+			fileRef = 8C8D2AA1380DC38ED14C8771;
+			settings = {
+				ATTRIBUTES = (RemoveHeadersOnCopy, );
+			};
+		};
+		9BE2E51A76C08E699C86D426 = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				CFD2AD8190E3F17B9788A52A,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DD888ECA318A025BD4C95807 = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1781F676DEDF5767F3243DB0;
+			proxyType = 1;
+			remoteGlobalIDString = 9C0BC40211921E05F0E0E49E;
+			remoteInfo = NaiwaWeatherWidget;
+		};
+		E4F3C5C0F835D58AFC5AD614 = {
+			isa = PBXTargetDependency;
+			target = 9C0BC40211921E05F0E0E49E;
+			targetProxy = DD888ECA318A025BD4C95807;
+		};
+		99E3A65F4F675A4C8FFE1D70 = {
+			isa = PBXNativeTarget;
+			buildPhases = (
+				B0F53FC2AFDA3376014A0A9B,
+				76535B6EEC56A51C79557182,
+				7B3FC2D3640485997EC5329C,
+				9BE2E51A76C08E699C86D426,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E4F3C5C0F835D58AFC5AD614,
+			);
+			name = NaiwaWeather;
+			packageProductDependencies = (
+			);
+			productName = NaiwaWeather;
+			productReference = 8E42256A89ABABDDA8DEA8F9;
+			productType = "com.apple.product-type.application";
+		};
+		9C0BC40211921E05F0E0E49E = {
+			isa = PBXNativeTarget;
+			buildPhases = (
+				095263F91C50168984087B8A,
+				30B8F4FA6A11A9833C49CABE,
+				EAA7B96DE0437155142268CD,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = NaiwaWeatherWidget;
+			packageProductDependencies = (
+			);
+			productName = NaiwaWeatherWidget;
+			productReference = 8C8D2AA1380DC38ED14C8771;
+			productType = "com.apple.product-type.app-extension";
+		};
+		7B2EDCE72AD696F18C8E0E01 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+					
+			};
+			name = Debug;
+		};
+		DD19BE33917991B70502B49B = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+					
+			};
+			name = Release;
+		};
+		6DCFAFB972CB84A9F2DB13C5 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+					PRODUCT_BUNDLE_IDENTIFIER = com.suxiami.naiwaweather;
+					MARKETING_VERSION = 1.2;
+					CURRENT_PROJECT_VERSION = 1;
+					IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+					SWIFT_VERSION = 5.0;
+					TARGETED_DEVICE_FAMILY = "1,2";
+					CODE_SIGN_STYLE = Automatic;
+					CODE_SIGN_ENTITLEMENTS = NaiwaWeather/NaiwaWeather.entitlements;
+					INFOPLIST_FILE = NaiwaWeather/Info.plist;
+					PRODUCT_NAME = "$(TARGET_NAME)";
+					ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+			};
+			name = Debug;
+		};
+		3CF02467EFBEC21658005BB8 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+					PRODUCT_BUNDLE_IDENTIFIER = com.suxiami.naiwaweather;
+					MARKETING_VERSION = 1.2;
+					CURRENT_PROJECT_VERSION = 1;
+					IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+					SWIFT_VERSION = 5.0;
+					TARGETED_DEVICE_FAMILY = "1,2";
+					CODE_SIGN_STYLE = Automatic;
+					CODE_SIGN_ENTITLEMENTS = NaiwaWeather/NaiwaWeather.entitlements;
+					INFOPLIST_FILE = NaiwaWeather/Info.plist;
+					PRODUCT_NAME = "$(TARGET_NAME)";
+					ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+			};
+			name = Release;
+		};
+		2AEE6C95B8913E8D0F8D33F2 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+					PRODUCT_BUNDLE_IDENTIFIER = com.suxiami.naiwaweather.widget;
+					MARKETING_VERSION = 1.2;
+					CURRENT_PROJECT_VERSION = 1;
+					IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+					SWIFT_VERSION = 5.0;
+					TARGETED_DEVICE_FAMILY = "1,2";
+					CODE_SIGN_STYLE = Automatic;
+					CODE_SIGN_ENTITLEMENTS = NaiwaWeatherWidget/NaiwaWeatherWidget.entitlements;
+					INFOPLIST_FILE = NaiwaWeatherWidget/Info.plist;
+					PRODUCT_NAME = "$(TARGET_NAME)";
+					SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		5B6E0E683DE4F27E5593AA18 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+					PRODUCT_BUNDLE_IDENTIFIER = com.suxiami.naiwaweather.widget;
+					MARKETING_VERSION = 1.2;
+					CURRENT_PROJECT_VERSION = 1;
+					IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+					SWIFT_VERSION = 5.0;
+					TARGETED_DEVICE_FAMILY = "1,2";
+					CODE_SIGN_STYLE = Automatic;
+					CODE_SIGN_ENTITLEMENTS = NaiwaWeatherWidget/NaiwaWeatherWidget.entitlements;
+					INFOPLIST_FILE = NaiwaWeatherWidget/Info.plist;
+					PRODUCT_NAME = "$(TARGET_NAME)";
+					SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+		D59EF853E2C86CAFB8568934 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7B2EDCE72AD696F18C8E0E01,
+				DD19BE33917991B70502B49B,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		37E9A93D27C476EBC2B85B58 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6DCFAFB972CB84A9F2DB13C5,
+				3CF02467EFBEC21658005BB8,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8A8ABF18ED5573F8CA09292A = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2AEE6C95B8913E8D0F8D33F2,
+				5B6E0E683DE4F27E5593AA18,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1781F676DEDF5767F3243DB0 = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					99E3A65F4F675A4C8FFE1D70 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+					9C0BC40211921E05F0E0E49E = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = D59EF853E2C86CAFB8568934;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 88932FD6DD0EDC80FBF1C921;
+			productRefGroup = 7806CD590FC22E1CCB4412FF;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				99E3A65F4F675A4C8FFE1D70,
+				9C0BC40211921E05F0E0E49E,
+			);
+		};
+	};
+	rootObject = 1781F676DEDF5767F3243DB0;
+}

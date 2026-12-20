@@ -1,0 +1,20 @@
+# macOS / Xcode
+.DS_Store
+build/
+DerivedData/
+*.xcuserdata/
+*.xcscmblueprint
+*.xccheckout
+*.moved-aside
+
+# Swift Package (本工程未使用，占位以防后续引入)
+.build/
+Packages/
+Package.resolved
+
+# 工程生成器辅助脚本（不纳入仓库）
+_tools/
+
+# 构建产物（CI 内重新生成）
+*.ipa
+*.app.dSYM.zip
