@@ -78,7 +78,7 @@ private struct CityRow: View {
     var body: some View {
         HStack(spacing: 12) {
             Image(systemName: isSelected ? "location.fill" : "mappin")
-                .foregroundStyle(isSelected ? .accentColor : .secondary)
+                .foregroundStyle(isSelected ? Color.accentColor : Color.secondary)
             VStack(alignment: .leading, spacing: 2) {
                 Text(city.name)
                     .font(.subheadline)
@@ -91,7 +91,7 @@ private struct CityRow: View {
             Spacer()
             if isSelected {
                 Image(systemName: "checkmark")
-                    .foregroundStyle(.accentColor)
+                    .foregroundStyle(Color.accentColor)
             }
         }
     }
