@@ -5,6 +5,7 @@
 //  @main WidgetBundle：汇总桌面组件（小 / 中 / 大）与锁屏组件（圆形 / 矩形 / 单行），共 6 个。
 //
 
+import SwiftUI
 import WidgetKit
 
 @main
