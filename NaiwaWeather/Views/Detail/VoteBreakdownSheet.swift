@@ -28,7 +28,7 @@ struct VoteBreakdownSheet: View {
         for vote in data.voteDetail ?? [] { voteMap[vote.source] = vote }
         var sourceMap: [String: SourceCondition] = [:]
         for source in data.sources ?? [] { sourceMap[source.source] = source }
-        let names = SourceOrder.ordered(Array(Set(voteMap.keys + sourceMap.keys)))
+        let names = SourceOrder.ordered(Array(Set(voteMap.keys).union(sourceMap.keys)))
 
         return names.map { name in
             let vote = voteMap[name]
