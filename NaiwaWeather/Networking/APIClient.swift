@@ -79,17 +79,17 @@ final class APIClient {
         let base = AppGroupStore.baseURL.trimmingCharacters(in: .whitespacesAndNewlines)
         guard !base.isEmpty else { return nil }
 
-        var components = URLComponents(string: base)
-        components?.path = components?.path.hasSuffix("/") == true
-            ? (components?.path.dropLast().description ?? "")
-            : (components?.path ?? "")
-        components?.path.append("/weather")
-        components?.queryItems = [
+        guard var components = URLComponents(string: base) else { return nil }
+        if components.path.hasSuffix("/") {
+            components.path = String(components.path.dropLast())
+        }
+        components.path.append("/weather")
+        components.queryItems = [
             URLQueryItem(name: "lat", value: String(format: "%.6f", lat)),
             URLQueryItem(name: "lon", value: String(format: "%.6f", lon))
         ]
 
-        guard let url = components?.url else { return nil }
+        guard let url = components.url else { return nil }
 
         var request = URLRequest(url: url)
         request.httpMethod = "GET"
