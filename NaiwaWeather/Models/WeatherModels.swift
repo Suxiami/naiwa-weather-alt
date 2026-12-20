@@ -52,15 +52,15 @@ struct WeatherData: Codable, Identifiable, Equatable {
 
     init(from decoder: Decoder) throws {
         let c = try decoder.container(keyedBy: CodingKeys.self)
-        updatedAt = try? c.decodeIfPresent(String.self, forKey: .updatedAt) ?? ""
-        timezone = try? c.decodeIfPresent(String.self, forKey: .timezone) ?? "Asia/Shanghai"
-        location = try? c.decodeIfPresent(Location.self, forKey: .location) ?? Location(name: "未知城市", lat: nil, lon: nil, admin: nil)
-        current = try? c.decodeIfPresent(CurrentWeather.self, forKey: .current) ?? CurrentWeather.empty
-        hourly = try? c.decodeIfPresent([HourlyItem].self, forKey: .hourly) ?? []
-        daily = try? c.decodeIfPresent([DailyItem].self, forKey: .daily) ?? []
-        warnings = try? c.decodeIfPresent([Warning].self, forKey: .warnings) ?? []
+        updatedAt = (try? c.decodeIfPresent(String.self, forKey: .updatedAt)) ?? ""
+        timezone = (try? c.decodeIfPresent(String.self, forKey: .timezone)) ?? "Asia/Shanghai"
+        location = (try? c.decodeIfPresent(Location.self, forKey: .location)) ?? Location(name: "未知城市", lat: nil, lon: nil, admin: nil)
+        current = (try? c.decodeIfPresent(CurrentWeather.self, forKey: .current)) ?? CurrentWeather.empty
+        hourly = (try? c.decodeIfPresent([HourlyItem].self, forKey: .hourly)) ?? []
+        daily = (try? c.decodeIfPresent([DailyItem].self, forKey: .daily)) ?? []
+        warnings = (try? c.decodeIfPresent([Warning].self, forKey: .warnings)) ?? []
         minutelySummary = try? c.decodeIfPresent(MinutelySummary.self, forKey: .minutelySummary)
-        sourceStatus = try? c.decodeIfPresent([SourceStatus].self, forKey: .sourceStatus) ?? []
+        sourceStatus = (try? c.decodeIfPresent([SourceStatus].self, forKey: .sourceStatus)) ?? []
     }
 }
 
@@ -126,14 +126,14 @@ struct CurrentWeather: Codable, Equatable {
 
     init(from decoder: Decoder) throws {
         let c = try decoder.container(keyedBy: CodingKeys.self)
-        condition = try? c.decodeIfPresent(String.self, forKey: .condition) ?? ""
-        temp = try? c.decodeIfPresent(Double.self, forKey: .temp) ?? 0
-        feelsLike = try? c.decodeIfPresent(Double.self, forKey: .feelsLike) ?? temp
-        humidity = try? c.decodeIfPresent(Double.self, forKey: .humidity) ?? 0
-        windKmh = try? c.decodeIfPresent(Double.self, forKey: .windKmh) ?? 0
-        votes = try? c.decodeIfPresent(Int.self, forKey: .votes) ?? 0
-        voteDetail = try? c.decodeIfPresent([SourceVote].self, forKey: .voteDetail) ?? []
-        sources = try? c.decodeIfPresent([SourceCondition].self, forKey: .sources) ?? []
+        condition = (try? c.decodeIfPresent(String.self, forKey: .condition)) ?? ""
+        temp = (try? c.decodeIfPresent(Double.self, forKey: .temp)) ?? 0
+        feelsLike = (try? c.decodeIfPresent(Double.self, forKey: .feelsLike)) ?? temp
+        humidity = (try? c.decodeIfPresent(Double.self, forKey: .humidity)) ?? 0
+        windKmh = (try? c.decodeIfPresent(Double.self, forKey: .windKmh)) ?? 0
+        votes = (try? c.decodeIfPresent(Int.self, forKey: .votes)) ?? 0
+        voteDetail = (try? c.decodeIfPresent([SourceVote].self, forKey: .voteDetail)) ?? []
+        sources = (try? c.decodeIfPresent([SourceCondition].self, forKey: .sources)) ?? []
     }
 }
 
@@ -184,9 +184,9 @@ struct HourlyItem: Codable, Equatable, Identifiable {
 
     init(from decoder: Decoder) throws {
         let c = try decoder.container(keyedBy: CodingKeys.self)
-        time = try? c.decodeIfPresent(String.self, forKey: .time) ?? ""
-        condition = try? c.decodeIfPresent(String.self, forKey: .condition) ?? ""
-        temp = try? c.decodeIfPresent(Double.self, forKey: .temp) ?? 0
+        time = (try? c.decodeIfPresent(String.self, forKey: .time)) ?? ""
+        condition = (try? c.decodeIfPresent(String.self, forKey: .condition)) ?? ""
+        temp = (try? c.decodeIfPresent(Double.self, forKey: .temp)) ?? 0
         feelsLike = try? c.decodeIfPresent(Double.self, forKey: .feelsLike)
         humidity = try? c.decodeIfPresent(Double.self, forKey: .humidity)
         windKmh = try? c.decodeIfPresent(Double.self, forKey: .windKmh)
@@ -247,10 +247,10 @@ struct DailyItem: Codable, Equatable, Identifiable {
 
     init(from decoder: Decoder) throws {
         let c = try decoder.container(keyedBy: CodingKeys.self)
-        date = try? c.decodeIfPresent(String.self, forKey: .date) ?? ""
-        condition = try? c.decodeIfPresent(String.self, forKey: .condition) ?? ""
-        tempHigh = try? c.decodeIfPresent(Double.self, forKey: .tempHigh) ?? 0
-        tempLow = try? c.decodeIfPresent(Double.self, forKey: .tempLow) ?? 0
+        date = (try? c.decodeIfPresent(String.self, forKey: .date)) ?? ""
+        condition = (try? c.decodeIfPresent(String.self, forKey: .condition)) ?? ""
+        tempHigh = (try? c.decodeIfPresent(Double.self, forKey: .tempHigh)) ?? 0
+        tempLow = (try? c.decodeIfPresent(Double.self, forKey: .tempLow)) ?? 0
         rainProb = try? c.decodeIfPresent(Double.self, forKey: .rainProb)
         windKmh = try? c.decodeIfPresent(Double.self, forKey: .windKmh)
         uvIndex = try? c.decodeIfPresent(Double.self, forKey: .uvIndex)
