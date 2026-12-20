@@ -481,7 +481,7 @@
 				55ACA1050A0559008B15CF2F,
 				AB2F1FF6EE6A568C3E1AF487,
 			);
-			path = NaiwaWeather;
+			name = NaiwaWeather;
 			sourceTree = "<group>";
 		};
 		7BC006063013CF8A350CA18C = {
@@ -496,7 +496,7 @@
 				3FA9403A10EF85C3E418F259,
 				1E18B5E3C2CD20799E1C9170,
 			);
-			path = NaiwaWeatherWidget;
+			name = NaiwaWeatherWidget;
 			sourceTree = "<group>";
 		};
 		7806CD590FC22E1CCB4412FF = {
