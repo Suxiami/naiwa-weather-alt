@@ -10,6 +10,7 @@ import WidgetKit
 @main
 struct NaiwaWeatherWidgetBundle: WidgetBundle {
 
+    @WidgetBundleBuilder
     var body: some Widget {
         // 桌面组件
         SmallWeatherWidget()
