@@ -692,6 +692,7 @@
 					SDKROOT = iphoneos;
 					SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 					SWIFT_VERSION = 5.0;
+					OTHER_SWIFT_FLAGS = "-parse-as-library";
 					TARGETED_DEVICE_FAMILY = "1,2";
 					CODE_SIGN_STYLE = Automatic;
 					CODE_SIGN_ENTITLEMENTS = NaiwaWeather/NaiwaWeather.entitlements;
@@ -711,6 +712,7 @@
 					SDKROOT = iphoneos;
 					SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 					SWIFT_VERSION = 5.0;
+					OTHER_SWIFT_FLAGS = "-parse-as-library";
 					TARGETED_DEVICE_FAMILY = "1,2";
 					CODE_SIGN_STYLE = Automatic;
 					CODE_SIGN_ENTITLEMENTS = NaiwaWeather/NaiwaWeather.entitlements;
@@ -730,6 +732,7 @@
 					SDKROOT = iphoneos;
 					SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 					SWIFT_VERSION = 5.0;
+					OTHER_SWIFT_FLAGS = "-parse-as-library";
 					TARGETED_DEVICE_FAMILY = "1,2";
 					CODE_SIGN_STYLE = Automatic;
 					CODE_SIGN_ENTITLEMENTS = NaiwaWeatherWidget/NaiwaWeatherWidget.entitlements;
@@ -749,6 +752,7 @@
 					SDKROOT = iphoneos;
 					SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 					SWIFT_VERSION = 5.0;
+					OTHER_SWIFT_FLAGS = "-parse-as-library";
 					TARGETED_DEVICE_FAMILY = "1,2";
 					CODE_SIGN_STYLE = Automatic;
 					CODE_SIGN_ENTITLEMENTS = NaiwaWeatherWidget/NaiwaWeatherWidget.entitlements;
