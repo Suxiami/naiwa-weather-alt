@@ -1,0 +1,16 @@
+.DS_Store
+build/
+DerivedData/
+*.xcuserdata/
+*.xcscmblueprint
+*.xccheckout
+*.moved-aside
+
+.build/
+Packages/
+Package.resolved
+
+_tools/
+
+*.ipa
+*.app.dSYM.zip
